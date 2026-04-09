@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>StudentProject1</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.wst.common.project.facet.core.builder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.wst.validation.validationbuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jem.workbench.JavaEMFNature</nature>
+		<nature>org.eclipse.wst.common.modulecore.ModuleCoreNature</nature>
+		<nature>org.eclipse.wst.common.project.facet.core.nature</nature>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+		<nature>org.eclipse.wst.jsdt.core.jsNature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>src/main/webapp/address.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/address.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/admin_dashboard.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/admin_dashboard.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/admin_login.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/admin_login.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/bag.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/bag.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/bg.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/bg.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/book_service.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/book_service.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/book_tiffin.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/book_tiffin.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/cart.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/cart.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/cleaning.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/cleaning.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/college.webp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/college.webp</location>
+		</link>
+		<link>
+			<name>src/main/webapp/custom_boxes_explore.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/custom_boxes_explore.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/daily_needs.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/daily_needs.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/divyesh.jpg</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/divyesh.jpg</location>
+		</link>
+		<link>
+			<name>src/main/webapp/electrician.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/electrician.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/hostel_pg_search.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/hostel_pg_search.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/house.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/house.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/indexx.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/indexx.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/laundry.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/laundry.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/login.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/login.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/order_success.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/order_success.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/payment.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/payment.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/plumber.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/plumber.png</location>
+		</link>
+		<link>
+			<name>src/main/webapp/property_details.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/property_details.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/services_explore.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/services_explore.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/stationery.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/stationery.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/stationery.png</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/images/stationery.jpg</location>
+		</link>
+		<link>
+			<name>src/main/webapp/update_details.py</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/update_details.py</location>
+		</link>
+		<link>
+			<name>src/main/webapp/update_pg.py</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/update_pg.py</location>
+		</link>
+		<link>
+			<name>src/main/webapp/user_profile.jsp</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/user_profile.html</location>
+		</link>
+		<link>
+			<name>src/main/webapp/voice.js</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/voice.js</location>
+		</link>
+		<link>
+			<name>src/main/webapp/WEB-INF/lib/gson-2.10.1.jar</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/gson-2.10.1.jar</location>
+		</link>
+		<link>
+			<name>src/main/webapp/WEB-INF/lib/mysql-connector-j-9.6.0.jar</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0/mysql-connector-j-9.6.0.jar</location>
+		</link>
+	</linkedResources>
+</projectDescription>
