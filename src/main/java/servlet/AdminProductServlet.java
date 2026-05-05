@@ -99,11 +99,11 @@ public class AdminProductServlet extends HttpServlet {
                 /* ── PG STAYS ────────────────────────────────────────── */
                 case "add_pg": {
                     PreparedStatement ps = con.prepareStatement(
-                        "INSERT INTO pg_stays(title,price,location,image_path) VALUES(?,?,?,?)");
+                        "INSERT INTO pg_stays(name,price,location,image_url) VALUES(?,?,?,?)");
                     ps.setString(1, safe(req, "name"));
                     ps.setInt(2,    safeInt(req, "price"));
                     ps.setString(3, safe(req, "location"));
-                    ps.setString(4, safe(req, "image_path"));
+                    ps.setString(4, safe(req, "image_url"));
                     ps.executeUpdate();
                     res.sendRedirect(redirect + "?tab=pg&msg=PG+added!");
                     break;

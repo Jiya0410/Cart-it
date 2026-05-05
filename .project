@@ -180,9 +180,19 @@
 			<location>C:/Users/Admin/Downloads/lelo2 (2)/lelo2/voice.js</location>
 		</link>
 		<link>
+			<name>src/main/webapp/WEB-INF/lib/activation-1.1.1.jar</name>
+			<type>1</type>
+			<location>C:/Users/Admin/eclipse-workspace1/.metadata/.plugins/org.eclipse.wst.server.core/tmp0/wtpwebapps/StudentProject1/WEB-INF/lib/activation-1.1.1.jar</location>
+		</link>
+		<link>
 			<name>src/main/webapp/WEB-INF/lib/gson-2.10.1.jar</name>
 			<type>1</type>
 			<location>C:/Users/Admin/Downloads/gson-2.10.1.jar</location>
+		</link>
+		<link>
+			<name>src/main/webapp/WEB-INF/lib/javax.mail-1.6.2.jar</name>
+			<type>1</type>
+			<location>C:/Users/Admin/Downloads/javax.mail-1.6.2.jar</location>
 		</link>
 		<link>
 			<name>src/main/webapp/WEB-INF/lib/mysql-connector-j-9.6.0.jar</name>
